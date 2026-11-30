@@ -460,6 +460,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Web-Developme
 - [Lottie Animations](https://lottiefiles.com/featured)
 - [Rive Animations](https://rive.app/)
 - [Oreo Doodle Icons](https://doodle.oreoui.com)
+- [Audio Visualizer Online](https://audiovisualizeronline.com/)
 
 ## Awesome CSS generators
 - [Buttons CSS generator](https://markodenic.com/tools/buttons-generator/)
