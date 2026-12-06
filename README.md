@@ -555,6 +555,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Web-Developme
 ## Code Generators
 - [React Native Shadow Generator](https://launchyourapp.dev/tools/react-native-shadow-generator)
 - [RYUSLOG cURL to Code](https://www.ryuslog.com/tools/curl) - Converts a cURL command into fetch, TypeScript, Python requests, or Go net/http code, and lists any flags it cannot translate.
+- [SpecPeek DESIGN.md Generator](https://specpeek.packdemo.com/tools/design-md-builder/) - Free offline browser tool that turns colors, fonts, and spacing into DESIGN.md, Tailwind CSS v4 @theme, CSS variables, and W3C Design Tokens JSON.
 
 ## Top React Component Libraries
 - [Material UI](https://mui.com/core/)
