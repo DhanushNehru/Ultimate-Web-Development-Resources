@@ -653,3 +653,4 @@ Thank You for being here :)
 
 ## GitAds Sponsored
 [![Sponsored by GitAds](https://gitads.dev/v1/ad-serve?source=dhanushnehru/ultimate-web-development-resources@github)](https://gitads.dev/v1/ad-track?source=dhanushnehru/ultimate-web-development-resources@github)
+
