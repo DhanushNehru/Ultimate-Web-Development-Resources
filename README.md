@@ -479,6 +479,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Web-Developme
 
 - [ToolKnit Gradient Generator](https://toolknit.com/tools/gradient-generator.html)
 - [Zelobiz Flexbox Generator](https://zelobiz.com/css-flexbox-generator/)
+- [WarpImage Liquid Glass Generator](https://warpimage.com/dev/liquid-glass-generator) - Free browser-based CSS backdrop-filter + SVG feDisplacementMap liquid glass generator with live preview and copy-paste HTML/CSS/SVG code
 
 ## Free YouTube resources
 - [Dhanush Nehru](https://www.youtube.com/@dhanushnehru)
