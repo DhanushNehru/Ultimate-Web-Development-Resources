@@ -344,6 +344,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Web-Developme
 - [FrostRank](https://frostrank.com) - Free suite of SEO and developer tools that run in the browser with no signup: JSON formatter, password generator, redirect checker, image compressor and more.
 - [Online JSON Formatter](https://online-json-formatter-ten.vercel.app/) - Free browser-based JSON formatter and validator that auto-fixes errors, minifies JSON and converts it to CSV, YAML, TypeScript and more
 -  [500Toolbox](https://www.500toolbox.com/) 
+- [LocalFileKit](https://www.getlocalfilekit.com/) - Free image compression, resizing and format conversion (JPG, PNG, WebP, AVIF) that runs entirely in the browser; files are never uploaded
 
 ## Screenshot Tools
 
