@@ -343,7 +343,8 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Web-Developme
 - [BatchSet](https://batchset.com)
 - [FrostRank](https://frostrank.com) - Free suite of SEO and developer tools that run in the browser with no signup: JSON formatter, password generator, redirect checker, image compressor and more.
 - [Online JSON Formatter](https://online-json-formatter-ten.vercel.app/) - Free browser-based JSON formatter and validator that auto-fixes errors, minifies JSON and converts it to CSV, YAML, TypeScript and more
--  [500Toolbox](https://www.500toolbox.com/) 
+-  [500Toolbox](https://www.500toolbox.com/)
+- [AutoHorse](https://autohorse.top/en) - Open-source developer workbench with browser-local utilities (Cron builder, cURL to fetch, chmod matrix, JWT decoder, JSON to TypeScript, Regex tester, Base64/SHA-256, Unix timestamp) plus edge-cached GitHub README SVG spec cards and 2026 Wrapped receipts. 
 
 ## Screenshot Tools
 
