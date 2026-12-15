@@ -344,6 +344,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Web-Developme
 - [FrostRank](https://frostrank.com) - Free suite of SEO and developer tools that run in the browser with no signup: JSON formatter, password generator, redirect checker, image compressor and more.
 - [Online JSON Formatter](https://online-json-formatter-ten.vercel.app/) - Free browser-based JSON formatter and validator that auto-fixes errors, minifies JSON and converts it to CSV, YAML, TypeScript and more
 -  [500Toolbox](https://www.500toolbox.com/) 
+- [Chrome Secret Menus](https://github.com/sparkyrider/chrome-secret-menus) - Guide to the built-in chrome:// pages like net-export, tracing and GPU, useful when debugging a site
 
 ## Screenshot Tools
 
