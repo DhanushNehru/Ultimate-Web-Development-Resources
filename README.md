@@ -125,6 +125,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Web-Developme
 - [Origami Studio](https://origami.design/)
 - [strapi](https://strapi.io/)
 - [Kite](https://kite.new/)
+- [SpokesX Short-Form Video Safe-Zone Checker](https://www.spokesx.com/tools/short-form-video-specs-checker) - Free browser-based 9:16, 1:1 and 16:9 UI overlay safe-zone previewer for short-form video layouts with no signup
 
 ## Free Hosting
 
