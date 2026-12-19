@@ -343,6 +343,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Web-Developme
 - [BatchSet](https://batchset.com)
 - [FrostRank](https://frostrank.com) - Free suite of SEO and developer tools that run in the browser with no signup: JSON formatter, password generator, redirect checker, image compressor and more.
 - [Online JSON Formatter](https://online-json-formatter-ten.vercel.app/) - Free browser-based JSON formatter and validator that auto-fixes errors, minifies JSON and converts it to CSV, YAML, TypeScript and more
+-  [500Toolbox](https://www.500toolbox.com/) 
 - [Kunavo API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser) - Inspect saved AI API responses for authentication, quota, rate-limit and SSE errors locally in the browser; free and no account required.
 
 ## Screenshot Tools
@@ -461,6 +462,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Web-Developme
 - [Lottie Animations](https://lottiefiles.com/featured)
 - [Rive Animations](https://rive.app/)
 - [Oreo Doodle Icons](https://doodle.oreoui.com)
+- [Animation Handbook](https://matinmonshizadeh.github.io/animation-handbook/)
 
 ## Awesome CSS generators
 - [Buttons CSS generator](https://markodenic.com/tools/buttons-generator/)
@@ -480,6 +482,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Web-Developme
 
 - [ToolKnit Gradient Generator](https://toolknit.com/tools/gradient-generator.html)
 - [Zelobiz Flexbox Generator](https://zelobiz.com/css-flexbox-generator/)
+- [WarpImage Liquid Glass Generator](https://warpimage.com/dev/liquid-glass-generator) - Free browser-based CSS backdrop-filter + SVG feDisplacementMap liquid glass generator with live preview and copy-paste HTML/CSS/SVG code
 
 ## Free YouTube resources
 - [Dhanush Nehru](https://www.youtube.com/@dhanushnehru)
@@ -552,10 +555,12 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Web-Developme
 - [Plunker](https://plnkr.co/)
 - [StackBlitz](https://stackblitz.com/)
 - [Replit](https://replit.com)
+- [iLoveDevTool](https://www.ilovedevtool.com/en-US) - Free online code playgrounds for Python, PHP, Java, C++ and Go (with interactive stdin and multi-file projects), plus JSON/XML converters, formatters, text diff and regex tools. No signup required.
 
 ## Code Generators
 - [React Native Shadow Generator](https://launchyourapp.dev/tools/react-native-shadow-generator)
 - [RYUSLOG cURL to Code](https://www.ryuslog.com/tools/curl) - Converts a cURL command into fetch, TypeScript, Python requests, or Go net/http code, and lists any flags it cannot translate.
+- [SpecPeek DESIGN.md Generator](https://specpeek.packdemo.com/tools/design-md-builder/) - Free offline browser tool that turns colors, fonts, and spacing into DESIGN.md, Tailwind CSS v4 @theme, CSS variables, and W3C Design Tokens JSON.
 
 ## Top React Component Libraries
 - [Material UI](https://mui.com/core/)
