@@ -1,7 +1,7 @@
 # [Ultimate Web Development Resources](https://dhanushnehru.github.io/Ultimate-Web-Development-Resources)
 
 [![Join Our Discord](https://img.shields.io/badge/Discord-Join%20Server-blue?logo=discord&style=for-the-badge)](https://discord.com/invite/Yn9g6KuWyA)
-[![Subscribe on YouTube](https://img.shields.io/badge/YouTube-Subscribe-red?logo=youtube&style=for-the-badge)](https://www.youtube.com/@dhanushnehru?sub_confirmation=1)
+[![Subscribe on YouTube](https://img.shields.io/badge/YouTube-Subscribe-red?logo=youtube&style=for-the-badge)](https://www.youtube.com/@dhanushnehru?sub_confirmation=1)5
 [![Subscribe to Newsletter](https://img.shields.io/badge/Newsletter-Subscribe-orange?style=for-the-badge)](https://dhanushn.substack.com/)
 
 A collection of Web Developement Resources at one place
@@ -343,7 +343,8 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Web-Developme
 - [BatchSet](https://batchset.com)
 - [FrostRank](https://frostrank.com) - Free suite of SEO and developer tools that run in the browser with no signup: JSON formatter, password generator, redirect checker, image compressor and more.
 - [Online JSON Formatter](https://online-json-formatter-ten.vercel.app/) - Free browser-based JSON formatter and validator that auto-fixes errors, minifies JSON and converts it to CSV, YAML, TypeScript and more
--  [500Toolbox](https://www.500toolbox.com/) 
+-  [500Toolbox](https://www.500toolbox.com/)
+-  [UMD SVG to PNG Converter](https://umd.designoasisco.com/tools/svg-to-png) - Free browser-based SVG to PNG converter that processes files locally with no upload or account.
 
 ## Screenshot Tools
 
