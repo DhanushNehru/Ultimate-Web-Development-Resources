@@ -344,6 +344,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Web-Developme
 - [FrostRank](https://frostrank.com) - Free suite of SEO and developer tools that run in the browser with no signup: JSON formatter, password generator, redirect checker, image compressor and more.
 - [Online JSON Formatter](https://online-json-formatter-ten.vercel.app/) - Free browser-based JSON formatter and validator that auto-fixes errors, minifies JSON and converts it to CSV, YAML, TypeScript and more
 -  [500Toolbox](https://www.500toolbox.com/) 
+- [Seonix SEO Tools](https://seonix.ai/tools) - 14 free SEO checkers and generators with no signup: meta tags, redirects, robots.txt, sitemaps, schema markup, hreflang and AI crawler access
 - [Kunavo API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser) - Inspect saved AI API responses for authentication, quota, rate-limit and SSE errors locally in the browser; free and no account required.
 
 ## Screenshot Tools
@@ -630,6 +631,7 @@ Please note that the links provided are the GitHub repository URLs for each proj
 
 ## Web For Testing and Check The Security Score 
 - [Security Headers](https://securityheaders.com/)
+- [HTTP Security Headers Checker](https://alexi.sh/tools/http-security-headers) - Free checker that grades 8 response headers (HSTS, CSP, X-Frame-Options, Referrer-Policy, Permissions-Policy...) and gives a recommended value for each missing one.
 - [SSL Labs ](https://www.ssllabs.com/)
 - [HackerTarget](https://hackertarget.com/vulnerability-scanner/)
 - [Qualys SSL Labs](https://www.ssllabs.com/ssltest/)
