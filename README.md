@@ -359,6 +359,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Web-Developme
 - [Interview Cake](https://www.interviewcake.com)
 - [Google Interview Warmup](https://grow.google/certificates/interview-warmup/)
 - [JS Challenger Interview Handbook](https://jscodechallenges.vercel.app/)
+- [FrontendAtlas Interview Guide](https://frontendatlas.com/guides/interview-blueprint/intro)
 
 ## Free Website Templates For Inspiration
 
