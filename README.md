@@ -248,6 +248,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Web-Developme
 - [Realtime Colors](https://www.realtimecolors.com)
 - [Adobe Colors](https://color.adobe.com)
 - [cv.cm Contrast Checker](https://cv.cm/en/contrast/)
+- [Hex Color Palette Generator](https://z-ax.com/hexcolor/color-palette-generator/) - Free in-browser tool that builds five color harmonies (complementary, analogous, triadic, split-complementary, monochrome) from one hex code.
 
 ## Chrome Extensions For Web Developers
 
