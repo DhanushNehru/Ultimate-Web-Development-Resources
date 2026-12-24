@@ -345,6 +345,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Web-Developme
 - [Online JSON Formatter](https://online-json-formatter-ten.vercel.app/) - Free browser-based JSON formatter and validator that auto-fixes errors, minifies JSON and converts it to CSV, YAML, TypeScript and more
 -  [500Toolbox](https://www.500toolbox.com/) 
 - [Seonix SEO Tools](https://seonix.ai/tools) - 14 free SEO checkers and generators with no signup: meta tags, redirects, robots.txt, sitemaps, schema markup, hreflang and AI crawler access
+- [AI SEO Lab Notes AI crawler check](https://aiseolabnotes.com/check/) - Free check of what ChatGPT, Claude and Perplexity would meet on a page: robots.txt rules, text without JavaScript, llms.txt and sitemap. No signup
 
 ## Screenshot Tools
 
