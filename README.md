@@ -421,6 +421,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Web-Developme
 - [Learn JavaScript: Free JS Courses for Beginners (FreeCodeCamp - Documentation)](https://www.freecodecamp.org/news/learn-javascript-free-js-courses-for-beginners/)
 - [Chai aur Javascript / (Chai aur Code)](https://www.youtube.com/playlist?list=PLu71SKxNbfoBuX3f4EOACle2y-tRC5Q37)
 - [The Concise TypeScript Book](https://github.com/gibbok/typescript-book) - A free and open-source TypeScript book for web developers.
+- [HTML5 Advent Guides](https://html5advent.com/guides) - Free guides to modern browser APIs (IndexedDB, Web Workers, Service Worker, AbortController, the event loop) with runnable examples and browser support notes.
 
 
 ## Let's pick a framework/library for you
