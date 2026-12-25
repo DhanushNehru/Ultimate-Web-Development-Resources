@@ -162,6 +162,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Web-Developme
 - [u Host Full](https://www.uhostfull.com/)
 - [Freehostia](https://www.freehostia.com/)
 - [000webhost.com](https://www.000webhost.com/)
+- [BrewPage](https://brewpage.app)
 
 ## Websites to learn
 
@@ -248,6 +249,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Web-Developme
 - [Realtime Colors](https://www.realtimecolors.com)
 - [Adobe Colors](https://color.adobe.com)
 - [cv.cm Contrast Checker](https://cv.cm/en/contrast/)
+- [Color Temperature Kelvin Chart](https://blenderapi.com/render-glossary/color/color-temperature-kelvin/)
 
 ## Chrome Extensions For Web Developers
 
@@ -271,6 +273,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Web-Developme
 - [React Developer Tools](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi)
 - [Redux DevTools](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd)
 - [Fonts Ninja](https://chromewebstore.google.com/detail/fonts-ninja/eljapbgkmlngdpckoiiibecpemleclhh)
+- [Is It Down? Website Down Checker from 3 Locations (12happy)](https://chromewebstore.google.com/detail/is-it-down-website-down-c/akjhkhondbmjcgjmgkmidcdajijfegag)
 
 ## Chart Visualizations
 
@@ -345,6 +348,8 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Web-Developme
 - [Online JSON Formatter](https://online-json-formatter-ten.vercel.app/) - Free browser-based JSON formatter and validator that auto-fixes errors, minifies JSON and converts it to CSV, YAML, TypeScript and more
 -  [500Toolbox](https://www.500toolbox.com/) 
 - [LocalFileKit](https://www.getlocalfilekit.com/) - Free image compression, resizing and format conversion (JPG, PNG, WebP, AVIF) that runs entirely in the browser; files are never uploaded
+- [Seonix SEO Tools](https://seonix.ai/tools) - 14 free SEO checkers and generators with no signup: meta tags, redirects, robots.txt, sitemaps, schema markup, hreflang and AI crawler access
+- [Kunavo API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser) - Inspect saved AI API responses for authentication, quota, rate-limit and SSE errors locally in the browser; free and no account required.
 
 ## Screenshot Tools
 
@@ -417,6 +422,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Web-Developme
 - [Learn JavaScript: Free JS Courses for Beginners (FreeCodeCamp - Documentation)](https://www.freecodecamp.org/news/learn-javascript-free-js-courses-for-beginners/)
 - [Chai aur Javascript / (Chai aur Code)](https://www.youtube.com/playlist?list=PLu71SKxNbfoBuX3f4EOACle2y-tRC5Q37)
 - [The Concise TypeScript Book](https://github.com/gibbok/typescript-book) - A free and open-source TypeScript book for web developers.
+- [HTML5 Advent Guides](https://html5advent.com/guides) - Free guides to modern browser APIs (IndexedDB, Web Workers, Service Worker, AbortController, the event loop) with runnable examples and browser support notes.
 
 
 ## Let's pick a framework/library for you
@@ -630,9 +636,11 @@ Please note that the links provided are the GitHub repository URLs for each proj
 
 ## Web For Testing and Check The Security Score 
 - [Security Headers](https://securityheaders.com/)
+- [HTTP Security Headers Checker](https://alexi.sh/tools/http-security-headers) - Free checker that grades 8 response headers (HSTS, CSP, X-Frame-Options, Referrer-Policy, Permissions-Policy...) and gives a recommended value for each missing one.
 - [SSL Labs ](https://www.ssllabs.com/)
 - [HackerTarget](https://hackertarget.com/vulnerability-scanner/)
 - [Qualys SSL Labs](https://www.ssllabs.com/ssltest/)
+- [12happy SSL Checker](https://www.12hpy.com/tools/ssl-checker)
 
 ## License
 This project is licensed under the CC0 1.0 Universal - see the [LICENSE](./LICENSE) file for details.

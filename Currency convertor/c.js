@@ -1,5 +1,8 @@
-const BASE_URL =
-  "https://cdn.jsdelivr.net/gh/fawazahmed0/currency-api@1/latest/currencies";
+// Each source returns every rate for one base: { date, usd: { eur: 0.92, ... } }
+const RATE_SOURCES = [
+  "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies",
+  "https://allratestoday.com/api/compat/currency-api/latest/v1/currencies",
+];
 
 const dropdowns = document.querySelectorAll(".dropdown select");
 const btn = document.querySelector("form button");
@@ -25,6 +28,21 @@ for (let select of dropdowns) {
   });
 }
 
+const fetchRate = async (from, to) => {
+  for (const source of RATE_SOURCES) {
+    try {
+      const response = await fetch(`${source}/${from}.json`);
+      if (!response.ok) continue;
+      const data = await response.json();
+      const rate = data[from]?.[to];
+      if (rate) return rate;
+    } catch (err) {
+      console.warn(`${source} failed`, err);
+    }
+  }
+  return null;
+};
+
 const updateExchangeRate = async () => {
   let amount = document.querySelector(".amount input");
   let amtVal = amount.value;
@@ -32,10 +50,14 @@ const updateExchangeRate = async () => {
     amtVal = 1;
     amount.value = "1";
   }
-  const URL = `${BASE_URL}/${fromCurr.value.toLowerCase()}/${toCurr.value.toLowerCase()}.json`;
-  let response = await fetch(URL);
-  let data = await response.json();
-  let rate = data[toCurr.value.toLowerCase()];
+  let rate = await fetchRate(
+    fromCurr.value.toLowerCase(),
+    toCurr.value.toLowerCase()
+  );
+  if (rate === null) {
+    msg.innerText = `No rate available for ${fromCurr.value} to ${toCurr.value}`;
+    return;
+  }
 
   let finalAmount = amtVal * rate;
   msg.innerText = `${amtVal} ${fromCurr.value} = ${finalAmount} ${toCurr.value}`;
