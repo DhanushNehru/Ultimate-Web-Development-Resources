@@ -162,6 +162,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Web-Developme
 - [u Host Full](https://www.uhostfull.com/)
 - [Freehostia](https://www.freehostia.com/)
 - [000webhost.com](https://www.000webhost.com/)
+- [BrewPage](https://brewpage.app)
 
 ## Websites to learn
 
