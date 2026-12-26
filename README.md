@@ -349,6 +349,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Web-Developme
 -  [500Toolbox](https://www.500toolbox.com/) 
 - [Seonix SEO Tools](https://seonix.ai/tools) - 14 free SEO checkers and generators with no signup: meta tags, redirects, robots.txt, sitemaps, schema markup, hreflang and AI crawler access
 - [Kunavo API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser) - Inspect saved AI API responses for authentication, quota, rate-limit and SSE errors locally in the browser; free and no account required.
+- [AI SEO, llms.txt & GEO Auditor](https://github.com/xiaomo945/ai-seo-llms-txt-geo-auditor) - Open-source MIT IDE extension and GitHub Action (@v1) for auditing /llms.txt, JSON-LD @graph structured data, and AI crawler robots.txt policies.
 
 ## Screenshot Tools
 
