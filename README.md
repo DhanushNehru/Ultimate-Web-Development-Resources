@@ -350,6 +350,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Web-Developme
 - [Seonix SEO Tools](https://seonix.ai/tools) - 14 free SEO checkers and generators with no signup: meta tags, redirects, robots.txt, sitemaps, schema markup, hreflang and AI crawler access
 - [Kunavo API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser) - Inspect saved AI API responses for authentication, quota, rate-limit and SSE errors locally in the browser; free and no account required.
 - [AuditSeal WCAG 2.2 Contrast & EAA Checker](https://auditseal.newideas.cc/tools/wcag-contrast-eaa-checker/) - Free browser-local WCAG 2.2 AA/AAA contrast fixer, HTML snippet pre-checker, and EU EAA/BFSG/RGAA clause reference with no signup required.
+- [AgencyX Page Size & Speed Checker](https://agencyx.dev/tools/page-speed-checker) - Free check of what a page makes visitors download: weight by file type, the 25 largest files, oversized images, render-blocking scripts and caching, with no signup
 
 ## Screenshot Tools
 
