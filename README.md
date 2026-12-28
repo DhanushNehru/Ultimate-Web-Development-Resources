@@ -362,7 +362,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Web-Developme
 - [Tech Interview Handbook](https://www.techinterviewhandbook.org/algorithms/study-cheatsheet/)
 - [React Interview Questions](https://github.com/sudheerj/reactjs-interview-questions)
 - [Interview Cake](https://www.interviewcake.com)
-- [Google Interview Warmup](https://grow.google/certificates/interview-warmup/)
+- [Interview Practice](https://interviewwhisperer.app/tools/interview-practice)
 - [JS Challenger Interview Handbook](https://jscodechallenges.vercel.app/)
 
 ## Free Website Templates For Inspiration
