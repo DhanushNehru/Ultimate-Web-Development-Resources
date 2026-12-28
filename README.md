@@ -274,6 +274,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Web-Developme
 - [Redux DevTools](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd)
 - [Fonts Ninja](https://chromewebstore.google.com/detail/fonts-ninja/eljapbgkmlngdpckoiiibecpemleclhh)
 - [Is It Down? Website Down Checker from 3 Locations (12happy)](https://chromewebstore.google.com/detail/is-it-down-website-down-c/akjhkhondbmjcgjmgkmidcdajijfegag)
+- [MockupTrace](https://mockuptrace.com)
 
 ## Chart Visualizations
 
