@@ -163,6 +163,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Web-Developme
 - [Freehostia](https://www.freehostia.com/)
 - [000webhost.com](https://www.000webhost.com/)
 - [BrewPage](https://brewpage.app)
+- [Simafri VPS for Students (partner schools)](https://www.simafri.com/en/free-vps-for-students/)
 
 ## Websites to learn
 
