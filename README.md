@@ -77,6 +77,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Web-Developme
   - [HTML Learning Resources](#html-learning-resources)
   - [CSS Learning Resources](#css-learning-resources)
   - [JS Learning Resources](#js-learning-resources)
+  - [CI/CD Tools](#cicd-tools)
   - [Top React Component Libraries](#top-react-component-libraries)
   - [Top JavaScript Libraries](#top-javascript-libraries)
   - [Top JavaScript Frameworks](#top-javascript-frameworks)
@@ -568,6 +569,10 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Web-Developme
 - [React Native Shadow Generator](https://launchyourapp.dev/tools/react-native-shadow-generator)
 - [RYUSLOG cURL to Code](https://www.ryuslog.com/tools/curl) - Converts a cURL command into fetch, TypeScript, Python requests, or Go net/http code, and lists any flags it cannot translate.
 - [SpecPeek DESIGN.md Generator](https://specpeek.packdemo.com/tools/design-md-builder/) - Free offline browser tool that turns colors, fonts, and spacing into DESIGN.md, Tailwind CSS v4 @theme, CSS variables, and W3C Design Tokens JSON.
+
+## CI/CD Tools
+
+- [Zipline](https://zipline.fast) - Runs the GitHub Actions jobs of a project, like tests and builds, on hosted Linux machines, with 12,000 free vCPU-minutes every month
 
 ## Top React Component Libraries
 - [Material UI](https://mui.com/core/)
