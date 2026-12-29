@@ -81,6 +81,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Web-Developme
   - [Top JavaScript Libraries](#top-javascript-libraries)
   - [Top JavaScript Frameworks](#top-javascript-frameworks)
   - [List Of Projects](#list-of-projects)
+- [AI SEO, llms.txt & GEO Auditor](https://github.com/xiaomo945/ai-seo-llms-txt-geo-auditor) - Open-source MIT IDE extension and GitHub Action (@v1) for auditing /llms.txt, JSON-LD @graph structured data, and AI crawler robots.txt policies.
 
 ## Web Development Roadmaps
 
