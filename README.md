@@ -470,6 +470,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Web-Developme
 - [Oreo Doodle Icons](https://doodle.oreoui.com)
 - [Animation Handbook](https://matinmonshizadeh.github.io/animation-handbook/)
 - [Awesome UI Motion](https://github.com/dxstudiobiz-oss/awesome-ui-motion) - 100 zero-dependency CSS and HTML UI motion presets with exact timing tokens and copy-ready AI porting prompts.
+- [Mova UI](https://mova-ui.com/) - Open-source React motion components, interactive CSS tools, and an agent skill for building polished web interfaces.
 
 ## Awesome CSS generators
 - [Buttons CSS generator](https://markodenic.com/tools/buttons-generator/)
