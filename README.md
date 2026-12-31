@@ -643,6 +643,7 @@ Please note that the links provided are the GitHub repository URLs for each proj
 - [Qualys SSL Labs](https://www.ssllabs.com/ssltest/)
 - [12happy SSL Checker](https://www.12hpy.com/tools/ssl-checker)
 - [Upwatchly SSL Checker](https://upwatchly.com/tools/ssl-checker/)
+- [Sumlator](https://sumlator.com/tools/headers) - Free zero-login HTTP security header, TLS/SSL, DNS/SPF/DMARC, and web tech stack security analyzer covering 6.6M+ crawled sites with a public JSON API, MIT CLI, and 20-tool MCP server.
 
 ## License
 This project is licensed under the CC0 1.0 Universal - see the [LICENSE](./LICENSE) file for details.
