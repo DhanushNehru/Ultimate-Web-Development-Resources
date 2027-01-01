@@ -349,6 +349,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Web-Developme
 -  [500Toolbox](https://www.500toolbox.com/) 
 - [Seonix SEO Tools](https://seonix.ai/tools) - 14 free SEO checkers and generators with no signup: meta tags, redirects, robots.txt, sitemaps, schema markup, hreflang and AI crawler access
 - [Kunavo API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser) - Inspect saved AI API responses for authentication, quota, rate-limit and SSE errors locally in the browser; free and no account required.
+- [AuditSeal WCAG 2.2 Contrast & EAA Checker](https://auditseal.newideas.cc/tools/wcag-contrast-eaa-checker/) - Free browser-local WCAG 2.2 AA/AAA contrast fixer, HTML snippet pre-checker, and EU EAA/BFSG/RGAA clause reference with no signup required.
 - [AI SEO Lab Notes AI crawler check](https://aiseolabnotes.com/check/) - Free check of what ChatGPT, Claude and Perplexity would meet on a page: robots.txt rules, text without JavaScript, llms.txt and sitemap. No signup
 
 ## Screenshot Tools
@@ -469,6 +470,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Web-Developme
 - [Rive Animations](https://rive.app/)
 - [Oreo Doodle Icons](https://doodle.oreoui.com)
 - [Animation Handbook](https://matinmonshizadeh.github.io/animation-handbook/)
+- [Awesome UI Motion](https://github.com/dxstudiobiz-oss/awesome-ui-motion) - 100 zero-dependency CSS and HTML UI motion presets with exact timing tokens and copy-ready AI porting prompts.
 
 ## Awesome CSS generators
 - [Buttons CSS generator](https://markodenic.com/tools/buttons-generator/)
@@ -641,6 +643,7 @@ Please note that the links provided are the GitHub repository URLs for each proj
 - [HackerTarget](https://hackertarget.com/vulnerability-scanner/)
 - [Qualys SSL Labs](https://www.ssllabs.com/ssltest/)
 - [12happy SSL Checker](https://www.12hpy.com/tools/ssl-checker)
+- [Upwatchly SSL Checker](https://upwatchly.com/tools/ssl-checker/)
 
 ## License
 This project is licensed under the CC0 1.0 Universal - see the [LICENSE](./LICENSE) file for details.
