@@ -579,6 +579,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Web-Developme
 - [Chakra UI](https://chakra-ui.com/)
 - [ThemeUI](https://theme-ui.com/)
 - [Markstream React](https://markstream.simonhe.me/frameworks/react)
+- [Magic UI](https://magicui.design/)
 
 ## Top JavaScript Libraries
 - [jQuery](https://jquery.com/)
