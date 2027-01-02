@@ -470,6 +470,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Web-Developme
 - [Oreo Doodle Icons](https://doodle.oreoui.com)
 - [Animation Handbook](https://matinmonshizadeh.github.io/animation-handbook/)
 - [Awesome UI Motion](https://github.com/dxstudiobiz-oss/awesome-ui-motion) - 100 zero-dependency CSS and HTML UI motion presets with exact timing tokens and copy-ready AI porting prompts.
+- [DSH Explore](https://dshapp.ai/templates?lang=en#gears) - Interactive SVG animation exercise with a prompt and checks for gear ratios, rotation direction and drag behavior.
 
 ## Awesome CSS generators
 - [Buttons CSS generator](https://markodenic.com/tools/buttons-generator/)
